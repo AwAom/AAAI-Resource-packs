@@ -202,6 +202,48 @@
     },
     "aaai.black_dragon_scale": {
       "textures": "textures/items/black_dragon_scale"
+    },
+    "aaai.netherite_intelligence_helmet": {
+      "textures": "textures/items/netherite_intelligence_helmet"
+    },
+    "aaai.netherite_intelligence_chestplate": {
+      "textures": "textures/items/netherite_intelligence_chestplate"
+    },
+    "aaai.netherite_intelligence_leggings": {
+      "textures": "textures/items/netherite_intelligence_leggings"
+    },
+    "aaai.netherite_intelligence_boots": {
+      "textures": "textures/items/netherite_intelligence_boots"
+    },
+    "aaai.netherite_talent_helmet": {
+      "textures": "textures/items/netherite_talent_helmet"
+    },
+    "aaai.netherite_talent_chestplate": {
+      "textures": "textures/items/netherite_talent_chestplate"
+    },
+    "aaai.netherite_talent_leggings": {
+      "textures": "textures/items/netherite_talent_leggings"
+    },
+    "aaai.netherite_talent_boots": {
+      "textures": "textures/items/netherite_talent_boots"
+    },
+    "aaai.netherite_doom_helmet": {
+      "textures": "textures/items/netherite_doom_helmet"
+    },
+    "aaai.netherite_doom_chestplate": {
+      "textures": "textures/items/netherite_doom_chestplate"
+    },
+    "aaai.netherite_doom_leggings": {
+      "textures": "textures/items/netherite_doom_leggings"
+    },
+    "aaai.netherite_doom_boots": {
+      "textures": "textures/items/netherite_doom_boots"
+    },
+    "aaai.intelligence_crystal": {
+      "textures": "textures/items/intelligence_crystal"
+    },
+    "aaai.talent_crystal": {
+      "textures": "textures/items/talent_crystal"
     }
   }
 }
