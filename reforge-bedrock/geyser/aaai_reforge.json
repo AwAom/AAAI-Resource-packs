@@ -157,6 +157,58 @@
           "icon": "aaai_reforge.reforge_ghost_re_slot",
           "creative_category": "items"
         }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:reforge_ghost_guarantee_card",
+        "bedrock_identifier": "aaai:reforge_ghost_guarantee_card",
+        "display_name": "Ghost Reforge Guarantee Card",
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_ghost_guarantee_card",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:gray_dye",
+        "bedrock_identifier": "aaai:reforge_ghost_guarantee_card_cmd",
+        "display_name": "Ghost Reforge Guarantee Card",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "reforge_ghost_guarantee_card"
+        },
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_ghost_guarantee_card",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:reforge_ghost_recipe_bypass",
+        "bedrock_identifier": "aaai:reforge_ghost_recipe_bypass",
+        "display_name": "Ghost Reforge Recipe Bypass Card",
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_ghost_recipe_bypass",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:gray_dye",
+        "bedrock_identifier": "aaai:reforge_ghost_recipe_bypass_cmd",
+        "display_name": "Ghost Reforge Recipe Bypass Card",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "reforge_ghost_recipe_bypass"
+        },
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_ghost_recipe_bypass",
+          "creative_category": "items"
+        }
       }
     ],
     "minecraft:copper_ingot": [
@@ -616,6 +668,58 @@
       },
       {
         "type": "definition",
+        "model": "aaai:reforge_stat_tal",
+        "bedrock_identifier": "aaai:reforge_stat_tal",
+        "display_name": "Stat Stone Talent",
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_stat_tal",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:prismarine_shard",
+        "bedrock_identifier": "aaai:reforge_stat_tal_cmd",
+        "display_name": "Stat Stone Talent",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "reforge_stat_tal"
+        },
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_stat_tal",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:reforge_stat_cha",
+        "bedrock_identifier": "aaai:reforge_stat_cha",
+        "display_name": "Stat Stone Charisma",
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_stat_cha",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:prismarine_shard",
+        "bedrock_identifier": "aaai:reforge_stat_cha_cmd",
+        "display_name": "Stat Stone Charisma",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "reforge_stat_cha"
+        },
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_stat_cha",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
         "model": "aaai:reforge_stat_random",
         "bedrock_identifier": "aaai:reforge_stat_random",
         "display_name": "Stat Stone Random",
@@ -771,6 +875,60 @@
         },
         "bedrock_options": {
           "icon": "aaai_reforge.reforge_stat_bundle",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:paper": [
+      {
+        "type": "definition",
+        "model": "aaai:reforge_guarantee_card",
+        "bedrock_identifier": "aaai:reforge_guarantee_card",
+        "display_name": "Reforge Guarantee Card",
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_guarantee_card",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:paper",
+        "bedrock_identifier": "aaai:reforge_guarantee_card_cmd",
+        "display_name": "Reforge Guarantee Card",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "reforge_guarantee_card"
+        },
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_guarantee_card",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:reforge_recipe_bypass",
+        "bedrock_identifier": "aaai:reforge_recipe_bypass",
+        "display_name": "Reforge Recipe Bypass Card",
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_recipe_bypass",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:paper",
+        "bedrock_identifier": "aaai:reforge_recipe_bypass_cmd",
+        "display_name": "Reforge Recipe Bypass Card",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "reforge_recipe_bypass"
+        },
+        "bedrock_options": {
+          "icon": "aaai_reforge.reforge_recipe_bypass",
           "creative_category": "items"
         }
       }

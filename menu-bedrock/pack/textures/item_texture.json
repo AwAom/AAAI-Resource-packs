@@ -119,6 +119,45 @@
     "aaai.menu_reward_hidden": {
       "textures": "textures/items/menu_reward_hidden"
     },
+    "aaai.menu_dungeon": {
+      "textures": "textures/items/menu_dungeon"
+    },
+    "aaai.menu_island_smrpg": {
+      "textures": "textures/items/menu_island_smrpg"
+    },
+    "aaai.menu_race_vampire": {
+      "textures": "textures/items/menu_race_vampire"
+    },
+    "aaai.menu_race_faelis": {
+      "textures": "textures/items/menu_race_faelis"
+    },
+    "aaai.menu_race_fairy": {
+      "textures": "textures/items/menu_race_fairy"
+    },
+    "aaai.menu_race_dwarf": {
+      "textures": "textures/items/menu_race_dwarf"
+    },
+    "aaai.menu_race_elve": {
+      "textures": "textures/items/menu_race_elve"
+    },
+    "aaai.menu_race_goblin": {
+      "textures": "textures/items/menu_race_goblin"
+    },
+    "aaai.menu_race_giant": {
+      "textures": "textures/items/menu_race_giant"
+    },
+    "aaai.menu_race_valkyrie": {
+      "textures": "textures/items/menu_race_valkyrie"
+    },
+    "aaai.menu_race_atlantean": {
+      "textures": "textures/items/menu_race_atlantean"
+    },
+    "aaai.menu_race_spectre": {
+      "textures": "textures/items/menu_race_spectre"
+    },
+    "aaai.menu_race_lightelve": {
+      "textures": "textures/items/menu_race_lightelve"
+    },
     "aaai_glass_pane": {
       "textures": "textures/blocks/glass"
     },

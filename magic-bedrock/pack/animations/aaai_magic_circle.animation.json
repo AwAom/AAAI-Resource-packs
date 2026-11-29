@@ -1,0 +1,45 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.aaai.magic_circle.outer": {
+      "loop": true,
+      "animation_length": 12.0,
+      "bones": {
+        "outer": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "12.0": [
+              0,
+              360,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.aaai.magic_circle.inner": {
+      "loop": true,
+      "animation_length": 8.0,
+      "bones": {
+        "inner": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "8.0": [
+              0,
+              -360,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

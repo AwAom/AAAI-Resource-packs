@@ -45,6 +45,20 @@
           "type": "minecraft:model",
           "model": "aaai:item/reforge_ghost_re_slot"
         }
+      },
+      {
+        "when": "reforge_ghost_guarantee_card",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/reforge_ghost_guarantee_card"
+        }
+      },
+      {
+        "when": "reforge_ghost_recipe_bypass",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/reforge_ghost_recipe_bypass"
+        }
       }
     ],
     "fallback": {

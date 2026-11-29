@@ -10,6 +10,13 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_pegasus"
         }
+      },
+      {
+        "when": "menu_race_elve",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_race_elve"
+        }
       }
     ],
     "fallback": {

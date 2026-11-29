@@ -82,6 +82,20 @@
         }
       },
       {
+        "when": "reforge_stat_tal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/reforge_stat_tal"
+        }
+      },
+      {
+        "when": "reforge_stat_cha",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/reforge_stat_cha"
+        }
+      },
+      {
         "when": "reforge_stat_random",
         "model": {
           "type": "minecraft:model",

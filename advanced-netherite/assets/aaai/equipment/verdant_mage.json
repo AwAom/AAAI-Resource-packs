@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "aaai:verdant_mage"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "aaai:verdant_mage"
+      }
+    ],
+    "wings": [
+      {
+        "texture": "aaai:verdant_mage"
+      }
+    ]
+  }
+}

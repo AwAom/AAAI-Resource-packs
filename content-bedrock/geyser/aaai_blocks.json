@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "blocks": {
+    "minecraft:note_block": {
+      "name": "aurora_block",
+      "display_name": "Aurora Block",
+      "only_override_states": true,
+      "included_in_creative_inventory": false,
+      "state_overrides": {
+        "instrument=bell,note=5,powered=false": {
+          "material_instances": {
+            "*": {
+              "texture": "aurora_block",
+              "render_method": "opaque",
+              "face_dimming": true,
+              "ambient_occlusion": true
+            }
+          },
+          "unit_cube": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+// AAAI: no dark box behind titles and subtitles (all of them, from every plugin). Only the two background images are
+// changed; element names as in Mojang/bedrock-samples resource_pack/ui/hud_screen.json (1.26.60.5).
+// Keep this the ONLY ui/hud_screen.json among the server's forced Bedrock packs: add later HUD changes here.
+{
+  "namespace": "hud",
+  "hud_title_text/title_frame/title_background": {
+    "alpha": 0
+  },
+  "hud_title_text/subtitle_frame/subtitle_background": {
+    "alpha": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "AAAI Magic Combat (Bedrock)",
+    "description": "Textures for the Magic Combat tomes, spell books and magic circle (item_model aaai:<id>)",
+    "uuid": "c3d8a1f6-5b27-4e90-a4d3-71f2b86e0c59",
+    "version": [
+      0,
+      7,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "e7a20b94-1d6c-4f38-9c85-3a4fd0b12e76",
+      "version": [
+        0,
+        7,
+        1
+      ]
+    }
+  ]
+}

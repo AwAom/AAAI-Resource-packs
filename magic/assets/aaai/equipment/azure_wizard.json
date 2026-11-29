@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "aaai:azure_wizard"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "aaai:azure_wizard"
+      }
+    ]
+  }
+}

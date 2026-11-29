@@ -10,6 +10,13 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_pay"
         }
+      },
+      {
+        "when": "menu_race_goblin",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_race_goblin"
+        }
       }
     ],
     "fallback": {

@@ -73,6 +73,9 @@
     },
     "aaai.skill_xp_bottle_500k_empty": {
       "textures": "textures/items/skill_xp_bottle_500k_empty"
+    },
+    "aaai.aurora_block": {
+      "textures": "textures/items/aurora_block"
     }
   }
 }

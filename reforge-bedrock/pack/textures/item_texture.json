@@ -20,6 +20,12 @@
     "aaai_reforge.reforge_ghost_re_slot": {
       "textures": "textures/items/reforge_ghost_re_slot"
     },
+    "aaai_reforge.reforge_ghost_guarantee_card": {
+      "textures": "textures/items/reforge_ghost_guarantee_card"
+    },
+    "aaai_reforge.reforge_ghost_recipe_bypass": {
+      "textures": "textures/items/reforge_ghost_recipe_bypass"
+    },
     "aaai_reforge.reforge_stone_1": {
       "textures": "textures/items/reforge_stone_1"
     },
@@ -71,6 +77,12 @@
     "aaai_reforge.reforge_stat_int": {
       "textures": "textures/items/reforge_stat_int"
     },
+    "aaai_reforge.reforge_stat_tal": {
+      "textures": "textures/items/reforge_stat_tal"
+    },
+    "aaai_reforge.reforge_stat_cha": {
+      "textures": "textures/items/reforge_stat_cha"
+    },
     "aaai_reforge.reforge_stat_random": {
       "textures": "textures/items/reforge_stat_random"
     },
@@ -88,6 +100,12 @@
     },
     "aaai_reforge.reforge_stat_bundle": {
       "textures": "textures/items/reforge_stat_bundle"
+    },
+    "aaai_reforge.reforge_guarantee_card": {
+      "textures": "textures/items/reforge_guarantee_card"
+    },
+    "aaai_reforge.reforge_recipe_bypass": {
+      "textures": "textures/items/reforge_recipe_bypass"
     }
   }
 }

@@ -1,0 +1,2 @@
+Wizard armor and crystal art in this folder: original AAAI work (tools/gen_mage_armor.py, gen_azure_wizard.py,
+gen_crimson_wizard.py in AAAI-Magic-Combat; gen_item_model_pack.py for the crystals). TEST-ONLY.

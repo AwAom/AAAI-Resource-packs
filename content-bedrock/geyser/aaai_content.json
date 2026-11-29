@@ -400,6 +400,18 @@
           "creative_category": "items"
         }
       }
+    ],
+    "minecraft:note_block": [
+      {
+        "type": "definition",
+        "model": "aaai:aurora_block",
+        "bedrock_identifier": "aaai:aurora_block_item",
+        "display_name": "Aurora Block",
+        "bedrock_options": {
+          "icon": "aaai.aurora_block",
+          "creative_category": "items"
+        }
+      }
     ]
   }
 }

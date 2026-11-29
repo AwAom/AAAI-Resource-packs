@@ -10,6 +10,13 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_race"
         }
+      },
+      {
+        "when": "menu_race_fairy",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_race_fairy"
+        }
       }
     ],
     "fallback": {

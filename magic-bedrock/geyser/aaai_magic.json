@@ -1,0 +1,507 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:book": [
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_fire_ball",
+        "bedrock_identifier": "aaai:magic_book_fire_ball",
+        "display_name": "Fire Ball Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_fire",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_stone_skin",
+        "bedrock_identifier": "aaai:magic_book_stone_skin",
+        "display_name": "Stone Skin Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_earth",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_healing_light",
+        "bedrock_identifier": "aaai:magic_book_healing_light",
+        "display_name": "Healing Light Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_light",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_frost_storm",
+        "bedrock_identifier": "aaai:magic_book_frost_storm",
+        "display_name": "Frost Storm Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_water",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_dark_veil",
+        "bedrock_identifier": "aaai:magic_book_dark_veil",
+        "display_name": "Dark Veil Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_dark",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_wind_blast",
+        "bedrock_identifier": "aaai:magic_book_wind_blast",
+        "display_name": "Wind Blast Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_wind",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_last_doom",
+        "bedrock_identifier": "aaai:magic_book_last_doom",
+        "display_name": "Last Doom Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_forbidden",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      }
+    ],
+    "minecraft:knowledge_book": [
+      {
+        "type": "definition",
+        "model": "aaai:spell_book_1",
+        "bedrock_identifier": "aaai:spell_book_1",
+        "display_name": "Spell Book 1",
+        "bedrock_options": {
+          "icon": "aaai.spell_book_1",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1,
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "bow"
+          }
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:spell_book_2",
+        "bedrock_identifier": "aaai:spell_book_2",
+        "display_name": "Spell Book 2",
+        "bedrock_options": {
+          "icon": "aaai.spell_book_2",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1,
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "bow"
+          }
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:spell_book_3",
+        "bedrock_identifier": "aaai:spell_book_3",
+        "display_name": "Spell Book 3",
+        "bedrock_options": {
+          "icon": "aaai.spell_book_3",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1,
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "bow"
+          }
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:spell_book_4",
+        "bedrock_identifier": "aaai:spell_book_4",
+        "display_name": "Spell Book 4",
+        "bedrock_options": {
+          "icon": "aaai.spell_book_4",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1,
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "bow"
+          }
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:spell_book_5",
+        "bedrock_identifier": "aaai:spell_book_5",
+        "display_name": "Spell Book 5",
+        "bedrock_options": {
+          "icon": "aaai.spell_book_5",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1,
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "bow"
+          }
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:spell_book_6",
+        "bedrock_identifier": "aaai:spell_book_6",
+        "display_name": "Spell Book 6",
+        "bedrock_options": {
+          "icon": "aaai.spell_book_6",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1,
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "bow"
+          }
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:spell_book_7",
+        "bedrock_identifier": "aaai:spell_book_7",
+        "display_name": "Spell Book 7",
+        "bedrock_options": {
+          "icon": "aaai.spell_book_7",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1,
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "bow"
+          }
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:spell_book_8",
+        "bedrock_identifier": "aaai:spell_book_8",
+        "display_name": "Spell Book 8",
+        "bedrock_options": {
+          "icon": "aaai.spell_book_8",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1,
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "bow"
+          }
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:spell_book_9",
+        "bedrock_identifier": "aaai:spell_book_9",
+        "display_name": "Spell Book 9",
+        "bedrock_options": {
+          "icon": "aaai.spell_book_9",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1,
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "bow"
+          }
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:casting_grimoire",
+        "bedrock_identifier": "aaai:casting_grimoire",
+        "display_name": "Casting Grimoire",
+        "bedrock_options": {
+          "icon": "aaai.casting_grimoire",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      }
+    ],
+    "minecraft:paper": [
+      {
+        "type": "definition",
+        "model": "aaai:magic_circle_bedrock",
+        "bedrock_identifier": "aaai:magic_circle_bedrock",
+        "display_name": "Magic Circle",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      }
+    ],
+    "minecraft:netherite_helmet": [
+      {
+        "type": "definition",
+        "model": "aaai:verdant_mage_helmet",
+        "bedrock_identifier": "aaai:verdant_mage_helmet",
+        "display_name": "Verdant Mage Hood",
+        "bedrock_options": {
+          "icon": "aaai.verdant_mage_helmet",
+          "protection_value": 3,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 407
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:azure_wizard_helmet",
+        "bedrock_identifier": "aaai:azure_wizard_helmet",
+        "display_name": "Azure Wizard Hat",
+        "bedrock_options": {
+          "icon": "aaai.azure_wizard_helmet",
+          "protection_value": 3,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 407
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:crimson_wizard_helmet",
+        "bedrock_identifier": "aaai:crimson_wizard_helmet",
+        "display_name": "Crimson Wizard Hat",
+        "bedrock_options": {
+          "icon": "aaai.crimson_wizard_helmet",
+          "protection_value": 3,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 407
+        }
+      }
+    ],
+    "minecraft:netherite_chestplate": [
+      {
+        "type": "definition",
+        "model": "aaai:verdant_mage_chestplate",
+        "bedrock_identifier": "aaai:verdant_mage_chestplate",
+        "display_name": "Verdant Mage Chestplate",
+        "bedrock_options": {
+          "icon": "aaai.verdant_mage_chestplate",
+          "protection_value": 8,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 592
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:azure_wizard_chestplate",
+        "bedrock_identifier": "aaai:azure_wizard_chestplate",
+        "display_name": "Azure Wizard Robe",
+        "bedrock_options": {
+          "icon": "aaai.azure_wizard_chestplate",
+          "protection_value": 8,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 592
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:crimson_wizard_chestplate",
+        "bedrock_identifier": "aaai:crimson_wizard_chestplate",
+        "display_name": "Crimson Wizard Robe",
+        "bedrock_options": {
+          "icon": "aaai.crimson_wizard_chestplate",
+          "protection_value": 8,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "chest"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 592
+        }
+      }
+    ],
+    "minecraft:netherite_leggings": [
+      {
+        "type": "definition",
+        "model": "aaai:verdant_mage_leggings",
+        "bedrock_identifier": "aaai:verdant_mage_leggings",
+        "display_name": "Verdant Mage Leggings",
+        "bedrock_options": {
+          "icon": "aaai.verdant_mage_leggings",
+          "protection_value": 6,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 555
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:azure_wizard_leggings",
+        "bedrock_identifier": "aaai:azure_wizard_leggings",
+        "display_name": "Azure Wizard Skirt",
+        "bedrock_options": {
+          "icon": "aaai.azure_wizard_leggings",
+          "protection_value": 6,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 555
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:crimson_wizard_leggings",
+        "bedrock_identifier": "aaai:crimson_wizard_leggings",
+        "display_name": "Crimson Wizard Skirt",
+        "bedrock_options": {
+          "icon": "aaai.crimson_wizard_leggings",
+          "protection_value": 6,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "legs"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 555
+        }
+      }
+    ],
+    "minecraft:netherite_boots": [
+      {
+        "type": "definition",
+        "model": "aaai:verdant_mage_boots",
+        "bedrock_identifier": "aaai:verdant_mage_boots",
+        "display_name": "Verdant Mage Boots",
+        "bedrock_options": {
+          "icon": "aaai.verdant_mage_boots",
+          "protection_value": 3,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 481
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:azure_wizard_boots",
+        "bedrock_identifier": "aaai:azure_wizard_boots",
+        "display_name": "Azure Wizard Boots",
+        "bedrock_options": {
+          "icon": "aaai.azure_wizard_boots",
+          "protection_value": 3,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 481
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:crimson_wizard_boots",
+        "bedrock_identifier": "aaai:crimson_wizard_boots",
+        "display_name": "Crimson Wizard Boots",
+        "bedrock_options": {
+          "icon": "aaai.crimson_wizard_boots",
+          "protection_value": 3,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "feet"
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 481
+        }
+      }
+    ]
+  }
+}
