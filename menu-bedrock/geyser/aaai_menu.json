@@ -419,6 +419,22 @@
           "icon": "aaai.menu_backpack",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "leather",
+        "bedrock_identifier": "aaai:menu_bauble_hand",
+        "display_name": "Menu Bauble Hand",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_hand"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_hand",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:clock": [
@@ -559,6 +575,22 @@
           "icon": "aaai.menu_race_fairy",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "amethyst_shard",
+        "bedrock_identifier": "aaai:menu_bauble_charm",
+        "display_name": "Menu Bauble Charm",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_charm"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_charm",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:lapis_lazuli": [
@@ -631,6 +663,230 @@
           "icon": "aaai.menu_slash",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_cross",
+        "display_name": "Menu Wire Cross",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_cross"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_cross",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_h",
+        "display_name": "Menu Wire Horizontal",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_h"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_h",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_v",
+        "display_name": "Menu Wire Vertical",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_v"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_v",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_l_ne",
+        "display_name": "Menu Wire L North-East",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_l_ne"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_l_ne",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_l_es",
+        "display_name": "Menu Wire L East-South",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_l_es"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_l_es",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_l_sw",
+        "display_name": "Menu Wire L South-West",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_l_sw"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_l_sw",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_l_wn",
+        "display_name": "Menu Wire L West-North",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_l_wn"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_l_wn",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_t_up",
+        "display_name": "Menu Wire T Up",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_t_up"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_t_up",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_t_right",
+        "display_name": "Menu Wire T Right",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_t_right"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_t_right",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_t_down",
+        "display_name": "Menu Wire T Down",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_t_down"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_t_down",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_t_left",
+        "display_name": "Menu Wire T Left",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_t_left"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_t_left",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_double_v",
+        "display_name": "Menu Wire Double Vertical",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_double_v"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_double_v",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_double_h",
+        "display_name": "Menu Wire Double Horizontal",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_double_h"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_double_h",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "stick",
+        "bedrock_identifier": "aaai:menu_wire_double_hash",
+        "display_name": "Menu Wire Double Hash",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_wire_double_hash"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_wire_double_hash",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:lead": [
@@ -647,6 +903,22 @@
         },
         "bedrock_options": {
           "icon": "aaai.menu_ally",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "lead",
+        "bedrock_identifier": "aaai:menu_bauble_belt",
+        "display_name": "Menu Bauble Belt",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_belt"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_belt",
           "creative_category": "none"
         }
       }
@@ -715,6 +987,22 @@
         },
         "bedrock_options": {
           "icon": "aaai.menu_race_goblin",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gold_nugget",
+        "bedrock_identifier": "aaai:menu_bauble_ring",
+        "display_name": "Menu Bauble Ring",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_ring"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_ring",
           "creative_category": "none"
         }
       }
@@ -913,6 +1201,94 @@
         },
         "bedrock_options": {
           "icon": "aaai.menu_race_lightelve",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:turtle_scute": [
+      {
+        "type": "definition",
+        "model": "turtle_scute",
+        "bedrock_identifier": "aaai:menu_bauble_head",
+        "display_name": "Menu Bauble Head",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_head"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_head",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:iron_chain": [
+      {
+        "type": "definition",
+        "model": "iron_chain",
+        "bedrock_identifier": "aaai:menu_bauble_necklace",
+        "display_name": "Menu Bauble Necklace",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_necklace"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_necklace",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:rabbit_foot": [
+      {
+        "type": "definition",
+        "model": "rabbit_foot",
+        "bedrock_identifier": "aaai:menu_bauble_foot",
+        "display_name": "Menu Bauble Foot",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_foot"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_foot",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:dragon_egg": [
+      {
+        "type": "definition",
+        "model": "dragon_egg",
+        "bedrock_identifier": "aaai:menu_dragon_egg",
+        "display_name": "Menu Dragon Egg",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_dragon_egg"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_dragon_egg",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "dragon_egg",
+        "bedrock_identifier": "aaai:menu_slot_dragon_egg",
+        "display_name": "Menu Slot Dragon Egg",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_slot_dragon_egg"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_slot_dragon_egg",
           "creative_category": "none"
         }
       }

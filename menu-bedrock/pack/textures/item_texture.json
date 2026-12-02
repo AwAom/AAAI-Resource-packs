@@ -158,6 +158,75 @@
     "aaai.menu_race_lightelve": {
       "textures": "textures/items/menu_race_lightelve"
     },
+    "aaai.menu_wire_cross": {
+      "textures": "textures/items/menu_wire_cross"
+    },
+    "aaai.menu_wire_h": {
+      "textures": "textures/items/menu_wire_h"
+    },
+    "aaai.menu_wire_v": {
+      "textures": "textures/items/menu_wire_v"
+    },
+    "aaai.menu_wire_l_ne": {
+      "textures": "textures/items/menu_wire_l_ne"
+    },
+    "aaai.menu_wire_l_es": {
+      "textures": "textures/items/menu_wire_l_es"
+    },
+    "aaai.menu_wire_l_sw": {
+      "textures": "textures/items/menu_wire_l_sw"
+    },
+    "aaai.menu_wire_l_wn": {
+      "textures": "textures/items/menu_wire_l_wn"
+    },
+    "aaai.menu_wire_t_up": {
+      "textures": "textures/items/menu_wire_t_up"
+    },
+    "aaai.menu_wire_t_right": {
+      "textures": "textures/items/menu_wire_t_right"
+    },
+    "aaai.menu_wire_t_down": {
+      "textures": "textures/items/menu_wire_t_down"
+    },
+    "aaai.menu_wire_t_left": {
+      "textures": "textures/items/menu_wire_t_left"
+    },
+    "aaai.menu_wire_double_v": {
+      "textures": "textures/items/menu_wire_double_v"
+    },
+    "aaai.menu_wire_double_h": {
+      "textures": "textures/items/menu_wire_double_h"
+    },
+    "aaai.menu_wire_double_hash": {
+      "textures": "textures/items/menu_wire_double_hash"
+    },
+    "aaai.menu_bauble_charm": {
+      "textures": "textures/items/menu_bauble_charm"
+    },
+    "aaai.menu_bauble_head": {
+      "textures": "textures/items/menu_bauble_head"
+    },
+    "aaai.menu_bauble_necklace": {
+      "textures": "textures/items/menu_bauble_necklace"
+    },
+    "aaai.menu_bauble_belt": {
+      "textures": "textures/items/menu_bauble_belt"
+    },
+    "aaai.menu_bauble_hand": {
+      "textures": "textures/items/menu_bauble_hand"
+    },
+    "aaai.menu_bauble_ring": {
+      "textures": "textures/items/menu_bauble_ring"
+    },
+    "aaai.menu_bauble_foot": {
+      "textures": "textures/items/menu_bauble_foot"
+    },
+    "aaai.menu_dragon_egg": {
+      "textures": "textures/items/menu_dragon_egg"
+    },
+    "aaai.menu_slot_dragon_egg": {
+      "textures": "textures/items/menu_slot_dragon_egg"
+    },
     "aaai_glass_pane": {
       "textures": "textures/blocks/glass"
     },

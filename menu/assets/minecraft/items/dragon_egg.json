@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "menu_dragon_egg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_dragon_egg"
+        }
+      },
+      {
+        "when": "menu_slot_dragon_egg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_slot_dragon_egg"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/dragon_egg"
+    }
+  }
+}

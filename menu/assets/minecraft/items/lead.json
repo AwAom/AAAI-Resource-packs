@@ -10,6 +10,13 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_ally"
         }
+      },
+      {
+        "when": "menu_bauble_belt",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_bauble_belt"
+        }
       }
     ],
     "fallback": {

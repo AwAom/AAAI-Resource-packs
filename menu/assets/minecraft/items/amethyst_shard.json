@@ -17,6 +17,13 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_race_fairy"
         }
+      },
+      {
+        "when": "menu_bauble_charm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_bauble_charm"
+        }
       }
     ],
     "fallback": {

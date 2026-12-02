@@ -10,6 +10,104 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_slash"
         }
+      },
+      {
+        "when": "menu_wire_cross",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_cross"
+        }
+      },
+      {
+        "when": "menu_wire_h",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_h"
+        }
+      },
+      {
+        "when": "menu_wire_v",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_v"
+        }
+      },
+      {
+        "when": "menu_wire_l_ne",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_l_ne"
+        }
+      },
+      {
+        "when": "menu_wire_l_es",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_l_es"
+        }
+      },
+      {
+        "when": "menu_wire_l_sw",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_l_sw"
+        }
+      },
+      {
+        "when": "menu_wire_l_wn",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_l_wn"
+        }
+      },
+      {
+        "when": "menu_wire_t_up",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_t_up"
+        }
+      },
+      {
+        "when": "menu_wire_t_right",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_t_right"
+        }
+      },
+      {
+        "when": "menu_wire_t_down",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_t_down"
+        }
+      },
+      {
+        "when": "menu_wire_t_left",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_t_left"
+        }
+      },
+      {
+        "when": "menu_wire_double_v",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_double_v"
+        }
+      },
+      {
+        "when": "menu_wire_double_h",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_double_h"
+        }
+      },
+      {
+        "when": "menu_wire_double_hash",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_wire_double_hash"
+        }
       }
     ],
     "fallback": {

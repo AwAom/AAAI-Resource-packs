@@ -17,6 +17,13 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_race_goblin"
         }
+      },
+      {
+        "when": "menu_bauble_ring",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_bauble_ring"
+        }
       }
     ],
     "fallback": {

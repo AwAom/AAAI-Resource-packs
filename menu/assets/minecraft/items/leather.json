@@ -10,6 +10,13 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_backpack"
         }
+      },
+      {
+        "when": "menu_bauble_hand",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_bauble_hand"
+        }
       }
     ],
     "fallback": {
