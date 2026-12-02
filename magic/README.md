@@ -15,3 +15,14 @@ No new texture or model is needed. Bedrock: add a `minecraft:book` entry in `res
   `attachables/magic_circle.json` draws both layers (4 blocks, outer 12 s / inner 8 s per turn). Java definition of this id is empty.
 - Art: `resourcepack-src/magic-circle/` (`tools/gen_magic_circle.py`). After changing art or colour run `tools/bake_magic_circle.py`
   (colours in `COLOURS`; Bedrock height / diameter are `HEIGHT_PX` / `DIAMETER_PX`, which it writes into the geometry).
+
+## Verdant Mage armor (model prototype, 0.5.0, Java only)
+Base = vanilla netherite armor, no plugin code and no stat changes yet. Edit `tools/gen_mage_armor.py` and rerun it
+(optional argument = approximate preview PNG; it is not the game renderer). The hood is an item model shown on the
+head, so the helmet's `equippable` has no asset_id. Cape = the `wings` layer of equipment `aaai:verdant_mage`
+(`aaai:verdant_mage_nocape` leaves it out); not yet confirmed in game. Bedrock (pack 0.5.0): `tools/mage_armor_bedrock.py`, run by the same generator, writes attachables, hood
+geometry, a 3-segment cape of our own (animation `aaai.verdant_mage.cape`, no elytra) and the 4 Geyser mapping
+entries. Owner approved the Bedrock look in game (2026-11-29).
+Method for new sets: `docs/design/ARMOR-MODEL-PLAYBOOK.md`.
+Test give: `/minecraft:give @s netherite_helmet[item_model="aaai:verdant_mage_helmet",equippable={slot:"head"}]`;
+other pieces: `netherite_<part>[item_model="aaai:verdant_mage_<part>",equippable={slot:"<slot>",asset_id:"aaai:verdant_mage"}]`.
