@@ -159,6 +159,22 @@
           "icon": "aaai.menu_tpa",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "name_tag",
+        "bedrock_identifier": "aaai:menu_nm_player",
+        "display_name": "Menu Netmode Player",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_nm_player"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_nm_player",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:bell": [
@@ -1259,6 +1275,78 @@
         }
       }
     ],
+    "minecraft:chainmail_helmet": [
+      {
+        "type": "definition",
+        "model": "chainmail_helmet",
+        "bedrock_identifier": "aaai:menu_bauble_cosmetic_head",
+        "display_name": "Menu Bauble Cosmetic Head",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_cosmetic_head"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_cosmetic_head",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:chainmail_chestplate": [
+      {
+        "type": "definition",
+        "model": "chainmail_chestplate",
+        "bedrock_identifier": "aaai:menu_bauble_cosmetic_chest",
+        "display_name": "Menu Bauble Cosmetic Chest",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_cosmetic_chest"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_cosmetic_chest",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:chainmail_leggings": [
+      {
+        "type": "definition",
+        "model": "chainmail_leggings",
+        "bedrock_identifier": "aaai:menu_bauble_cosmetic_legs",
+        "display_name": "Menu Bauble Cosmetic Legs",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_cosmetic_legs"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_cosmetic_legs",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:chainmail_boots": [
+      {
+        "type": "definition",
+        "model": "chainmail_boots",
+        "bedrock_identifier": "aaai:menu_bauble_cosmetic_feet",
+        "display_name": "Menu Bauble Cosmetic Feet",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bauble_cosmetic_feet"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bauble_cosmetic_feet",
+          "creative_category": "none"
+        }
+      }
+    ],
     "minecraft:dragon_egg": [
       {
         "type": "definition",
@@ -1289,6 +1377,114 @@
         },
         "bedrock_options": {
           "icon": "aaai.menu_slot_dragon_egg",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:grindstone": [
+      {
+        "type": "definition",
+        "model": "grindstone",
+        "bedrock_identifier": "aaai:menu_disenchant_table",
+        "display_name": "Menu Disenchant Table",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_disenchant_table"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_disenchant_table",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:repeater": [
+      {
+        "type": "definition",
+        "model": "repeater",
+        "bedrock_identifier": "aaai:menu_ping",
+        "display_name": "Menu Ping",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_ping"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_ping",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:clay_ball": [
+      {
+        "type": "definition",
+        "model": "clay_ball",
+        "bedrock_identifier": "aaai:menu_nm_chunk",
+        "display_name": "Menu Netmode Chunk",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_nm_chunk"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_nm_chunk",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:rotten_flesh": [
+      {
+        "type": "definition",
+        "model": "rotten_flesh",
+        "bedrock_identifier": "aaai:menu_nm_hostile",
+        "display_name": "Menu Netmode Hostile",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_nm_hostile"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_nm_hostile",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:porkchop": [
+      {
+        "type": "definition",
+        "model": "porkchop",
+        "bedrock_identifier": "aaai:menu_nm_animal",
+        "display_name": "Menu Netmode Animal",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_nm_animal"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_nm_animal",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:arrow": [
+      {
+        "type": "definition",
+        "model": "arrow",
+        "bedrock_identifier": "aaai:menu_nm_other",
+        "display_name": "Menu Netmode Other",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_nm_other"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_nm_other",
           "creative_category": "none"
         }
       }

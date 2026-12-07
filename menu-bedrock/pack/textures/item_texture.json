@@ -221,11 +221,44 @@
     "aaai.menu_bauble_foot": {
       "textures": "textures/items/menu_bauble_foot"
     },
+    "aaai.menu_bauble_cosmetic_head": {
+      "textures": "textures/items/menu_bauble_cosmetic_head"
+    },
+    "aaai.menu_bauble_cosmetic_chest": {
+      "textures": "textures/items/menu_bauble_cosmetic_chest"
+    },
+    "aaai.menu_bauble_cosmetic_legs": {
+      "textures": "textures/items/menu_bauble_cosmetic_legs"
+    },
+    "aaai.menu_bauble_cosmetic_feet": {
+      "textures": "textures/items/menu_bauble_cosmetic_feet"
+    },
     "aaai.menu_dragon_egg": {
       "textures": "textures/items/menu_dragon_egg"
     },
     "aaai.menu_slot_dragon_egg": {
       "textures": "textures/items/menu_slot_dragon_egg"
+    },
+    "aaai.menu_disenchant_table": {
+      "textures": "textures/items/menu_disenchant_table"
+    },
+    "aaai.menu_ping": {
+      "textures": "textures/items/menu_ping"
+    },
+    "aaai.menu_nm_chunk": {
+      "textures": "textures/items/menu_nm_chunk"
+    },
+    "aaai.menu_nm_player": {
+      "textures": "textures/items/menu_nm_player"
+    },
+    "aaai.menu_nm_hostile": {
+      "textures": "textures/items/menu_nm_hostile"
+    },
+    "aaai.menu_nm_animal": {
+      "textures": "textures/items/menu_nm_animal"
+    },
+    "aaai.menu_nm_other": {
+      "textures": "textures/items/menu_nm_other"
     },
     "aaai_glass_pane": {
       "textures": "textures/blocks/glass"

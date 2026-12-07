@@ -10,6 +10,13 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_tpa"
         }
+      },
+      {
+        "when": "menu_nm_player",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_nm_player"
+        }
       }
     ],
     "fallback": {
