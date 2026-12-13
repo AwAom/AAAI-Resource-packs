@@ -1,0 +1,45 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.aaai.dome_gyro.spin": {
+      "loop": true,
+      "bones": {
+        "ring0": {
+          "rotation": [
+            0,
+            "math.mod(query.life_time * 60.0 + 0.0, 360)",
+            0
+          ]
+        },
+        "ring1": {
+          "rotation": [
+            "math.mod(query.life_time * 70.2 + 34.377, 360)",
+            0,
+            0
+          ]
+        },
+        "ring2": {
+          "rotation": [
+            0,
+            "math.mod(query.life_time * 80.4 + 68.755, 360)",
+            0
+          ]
+        },
+        "ring3": {
+          "rotation": [
+            "math.mod(query.life_time * 90.6 + 103.132, 360)",
+            0,
+            0
+          ]
+        },
+        "ring4": {
+          "rotation": [
+            0,
+            "math.mod(query.life_time * 100.8 + 137.51, 360)",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

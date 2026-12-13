@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "aaai:spell_book_5",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/items/spell_book_5"
+      },
+      "geometry": {
+        "default": "geometry.aaai.cast_book"
+      },
+      "animations": {
+        "orbit": "animation.aaai.cast_book.orbit"
+      },
+      "scripts": {
+        "animate": [
+          "orbit"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.item_default"
+      ]
+    }
+  }
+}

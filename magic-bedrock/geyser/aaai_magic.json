@@ -92,6 +92,409 @@
         "components": {
           "minecraft:max_stack_size": 1
         }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_flame_curtain",
+        "bedrock_identifier": "aaai:magic_book_flame_curtain",
+        "display_name": "Flame Curtain Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_fire",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_berserker",
+        "bedrock_identifier": "aaai:magic_book_berserker",
+        "display_name": "Berserker Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_fire",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_guide_light",
+        "bedrock_identifier": "aaai:magic_book_guide_light",
+        "display_name": "Guide Light Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_fire",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_inferno_circle",
+        "bedrock_identifier": "aaai:magic_book_inferno_circle",
+        "display_name": "Inferno Circle Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_fire",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_ice_field",
+        "bedrock_identifier": "aaai:magic_book_ice_field",
+        "display_name": "Ice Field Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_water",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_water_ward",
+        "bedrock_identifier": "aaai:magic_book_water_ward",
+        "display_name": "Water Ward Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_water",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_stream_sight",
+        "bedrock_identifier": "aaai:magic_book_stream_sight",
+        "display_name": "Stream Sight Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_water",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_great_wave",
+        "bedrock_identifier": "aaai:magic_book_great_wave",
+        "display_name": "Great Wave Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_water",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_storm_ring",
+        "bedrock_identifier": "aaai:magic_book_storm_ring",
+        "display_name": "Storm Ring Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_wind",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_wind_ward",
+        "bedrock_identifier": "aaai:magic_book_wind_ward",
+        "display_name": "Wind Ward Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_wind",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_feather_fall",
+        "bedrock_identifier": "aaai:magic_book_feather_fall",
+        "display_name": "Feather Fall Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_wind",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_wind_cloud",
+        "bedrock_identifier": "aaai:magic_book_wind_cloud",
+        "display_name": "Wind Cloud Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_wind",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_stone_throw",
+        "bedrock_identifier": "aaai:magic_book_stone_throw",
+        "display_name": "Stone Throw Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_earth",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_earth_bind",
+        "bedrock_identifier": "aaai:magic_book_earth_bind",
+        "display_name": "Earth Bind Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_earth",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_earth_hand",
+        "bedrock_identifier": "aaai:magic_book_earth_hand",
+        "display_name": "Earth Hand Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_earth",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_meteor",
+        "bedrock_identifier": "aaai:magic_book_meteor",
+        "display_name": "Meteor Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_earth",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_light_laser",
+        "bedrock_identifier": "aaai:magic_book_light_laser",
+        "display_name": "Light Laser Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_light",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_heaven_seal",
+        "bedrock_identifier": "aaai:magic_book_heaven_seal",
+        "display_name": "Heaven Seal Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_light",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_blessing",
+        "bedrock_identifier": "aaai:magic_book_blessing",
+        "display_name": "Blessing Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_light",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_bright_eyes",
+        "bedrock_identifier": "aaai:magic_book_bright_eyes",
+        "display_name": "Bright Eyes Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_light",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_dark_lightning",
+        "bedrock_identifier": "aaai:magic_book_dark_lightning",
+        "display_name": "Dark Lightning Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_dark",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_life_drain",
+        "bedrock_identifier": "aaai:magic_book_life_drain",
+        "display_name": "Life Drain Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_dark",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_blood_pact",
+        "bedrock_identifier": "aaai:magic_book_blood_pact",
+        "display_name": "Blood Pact Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_dark",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_shadow_cloak",
+        "bedrock_identifier": "aaai:magic_book_shadow_cloak",
+        "display_name": "Shadow Cloak Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_dark",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_book_curse_trap",
+        "bedrock_identifier": "aaai:magic_book_curse_trap",
+        "display_name": "Curse Trap Tome",
+        "bedrock_options": {
+          "icon": "aaai.tome_dark",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_tome_bundle_earth",
+        "bedrock_identifier": "aaai:magic_tome_bundle_earth",
+        "display_name": "Magic Tome Bundle (Earth)",
+        "bedrock_options": {
+          "icon": "aaai.magic_tome_bundle_earth",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_tome_bundle_light",
+        "bedrock_identifier": "aaai:magic_tome_bundle_light",
+        "display_name": "Magic Tome Bundle (Light)",
+        "bedrock_options": {
+          "icon": "aaai.magic_tome_bundle_light",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_tome_bundle_water",
+        "bedrock_identifier": "aaai:magic_tome_bundle_water",
+        "display_name": "Magic Tome Bundle (Water)",
+        "bedrock_options": {
+          "icon": "aaai.magic_tome_bundle_water",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_tome_bundle_fire",
+        "bedrock_identifier": "aaai:magic_tome_bundle_fire",
+        "display_name": "Magic Tome Bundle (Fire)",
+        "bedrock_options": {
+          "icon": "aaai.magic_tome_bundle_fire",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_tome_bundle_wind",
+        "bedrock_identifier": "aaai:magic_tome_bundle_wind",
+        "display_name": "Magic Tome Bundle (Wind)",
+        "bedrock_options": {
+          "icon": "aaai.magic_tome_bundle_wind",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_tome_bundle_dark",
+        "bedrock_identifier": "aaai:magic_tome_bundle_dark",
+        "display_name": "Magic Tome Bundle (Dark)",
+        "bedrock_options": {
+          "icon": "aaai.magic_tome_bundle_dark",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
       }
     ],
     "minecraft:knowledge_book": [
@@ -109,7 +512,8 @@
           "minecraft:consumable": {
             "consume_seconds": 3600,
             "animation": "bow"
-          }
+          },
+          "minecraft:max_damage": 100
         }
       },
       {
@@ -126,7 +530,8 @@
           "minecraft:consumable": {
             "consume_seconds": 3600,
             "animation": "bow"
-          }
+          },
+          "minecraft:max_damage": 100
         }
       },
       {
@@ -143,7 +548,8 @@
           "minecraft:consumable": {
             "consume_seconds": 3600,
             "animation": "bow"
-          }
+          },
+          "minecraft:max_damage": 100
         }
       },
       {
@@ -160,7 +566,8 @@
           "minecraft:consumable": {
             "consume_seconds": 3600,
             "animation": "bow"
-          }
+          },
+          "minecraft:max_damage": 100
         }
       },
       {
@@ -177,7 +584,8 @@
           "minecraft:consumable": {
             "consume_seconds": 3600,
             "animation": "bow"
-          }
+          },
+          "minecraft:max_damage": 100
         }
       },
       {
@@ -194,7 +602,8 @@
           "minecraft:consumable": {
             "consume_seconds": 3600,
             "animation": "bow"
-          }
+          },
+          "minecraft:max_damage": 100
         }
       },
       {
@@ -211,7 +620,8 @@
           "minecraft:consumable": {
             "consume_seconds": 3600,
             "animation": "bow"
-          }
+          },
+          "minecraft:max_damage": 100
         }
       },
       {
@@ -228,7 +638,8 @@
           "minecraft:consumable": {
             "consume_seconds": 3600,
             "animation": "bow"
-          }
+          },
+          "minecraft:max_damage": 100
         }
       },
       {
@@ -245,7 +656,8 @@
           "minecraft:consumable": {
             "consume_seconds": 3600,
             "animation": "bow"
-          }
+          },
+          "minecraft:max_damage": 100
         }
       },
       {
@@ -258,7 +670,8 @@
           "creative_category": "items"
         },
         "components": {
-          "minecraft:max_stack_size": 1
+          "minecraft:max_stack_size": 1,
+          "minecraft:max_damage": 100
         }
       }
     ],
@@ -268,6 +681,231 @@
         "model": "aaai:magic_circle_bedrock",
         "bedrock_identifier": "aaai:magic_circle_bedrock",
         "display_name": "Magic Circle",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:forbidden_circle_bedrock",
+        "bedrock_identifier": "aaai:forbidden_circle_bedrock",
+        "display_name": "Forbidden Circle",
+        "bedrock_options": {
+          "icon": "aaai.forbidden_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:dome_gyro_bedrock",
+        "bedrock_identifier": "aaai:dome_gyro_bedrock",
+        "display_name": "Dome Gyroscope",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:seal_of_heaven_bedrock",
+        "bedrock_identifier": "aaai:seal_of_heaven_bedrock",
+        "display_name": "Seal of Heaven",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:seal_of_fire_bedrock",
+        "bedrock_identifier": "aaai:seal_of_fire_bedrock",
+        "display_name": "Seal of Fire",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:seal_of_dark_bedrock",
+        "bedrock_identifier": "aaai:seal_of_dark_bedrock",
+        "display_name": "Seal of Dark",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:seal_of_earth_bedrock",
+        "bedrock_identifier": "aaai:seal_of_earth_bedrock",
+        "display_name": "Seal of Earth",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:seal_of_water_bedrock",
+        "bedrock_identifier": "aaai:seal_of_water_bedrock",
+        "display_name": "Seal of Water",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:seal_of_wind_bedrock",
+        "bedrock_identifier": "aaai:seal_of_wind_bedrock",
+        "display_name": "Seal of Wind",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:azure_circle_bedrock",
+        "bedrock_identifier": "aaai:azure_circle_bedrock",
+        "display_name": "Azure Circle",
+        "bedrock_options": {
+          "icon": "aaai.azure_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:orchid_circle_bedrock",
+        "bedrock_identifier": "aaai:orchid_circle_bedrock",
+        "display_name": "Orchid Circle",
+        "bedrock_options": {
+          "icon": "aaai.orchid_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:azure_dome_gyro_bedrock",
+        "bedrock_identifier": "aaai:azure_dome_gyro_bedrock",
+        "display_name": "Azure Gyroscope",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:orchid_dome_gyro_bedrock",
+        "bedrock_identifier": "aaai:orchid_dome_gyro_bedrock",
+        "display_name": "Orchid Gyroscope",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:forbidden_dome_gyro_bedrock",
+        "bedrock_identifier": "aaai:forbidden_dome_gyro_bedrock",
+        "display_name": "Forbidden Gyroscope",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:meteor_rock_bedrock",
+        "bedrock_identifier": "aaai:meteor_rock_bedrock",
+        "display_name": "Meteor Rock",
+        "bedrock_options": {
+          "icon": "aaai.magic_circle"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:thrown_stone_bedrock",
+        "bedrock_identifier": "aaai:thrown_stone_bedrock",
+        "display_name": "Thrown Stone",
         "bedrock_options": {
           "icon": "aaai.magic_circle"
         },
@@ -500,6 +1138,112 @@
           },
           "minecraft:max_stack_size": 1,
           "minecraft:max_damage": 481
+        }
+      }
+    ],
+    "minecraft:quartz": [
+      {
+        "type": "definition",
+        "model": "aaai:magic_ring_earth",
+        "bedrock_identifier": "aaai:magic_ring_earth",
+        "display_name": "Magic Ring of Earth",
+        "bedrock_options": {
+          "icon": "aaai.magic_ring_earth",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_ring_water",
+        "bedrock_identifier": "aaai:magic_ring_water",
+        "display_name": "Magic Ring of Water",
+        "bedrock_options": {
+          "icon": "aaai.magic_ring_water",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_ring_fire",
+        "bedrock_identifier": "aaai:magic_ring_fire",
+        "display_name": "Magic Ring of Fire",
+        "bedrock_options": {
+          "icon": "aaai.magic_ring_fire",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_ring_wind",
+        "bedrock_identifier": "aaai:magic_ring_wind",
+        "display_name": "Magic Ring of Wind",
+        "bedrock_options": {
+          "icon": "aaai.magic_ring_wind",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_ring_light",
+        "bedrock_identifier": "aaai:magic_ring_light",
+        "display_name": "Magic Ring of Light",
+        "bedrock_options": {
+          "icon": "aaai.magic_ring_light",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_ring_dark",
+        "bedrock_identifier": "aaai:magic_ring_dark",
+        "display_name": "Magic Ring of Dark",
+        "bedrock_options": {
+          "icon": "aaai.magic_ring_dark",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_ring_test",
+        "bedrock_identifier": "aaai:magic_ring_test",
+        "display_name": "Magic Ring of Test",
+        "bedrock_options": {
+          "icon": "aaai.magic_ring_test",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:magic_ring_forbidden",
+        "bedrock_identifier": "aaai:magic_ring_forbidden",
+        "display_name": "Magic Ring of Forbidden",
+        "bedrock_options": {
+          "icon": "aaai.magic_ring_forbidden",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
         }
       }
     ]

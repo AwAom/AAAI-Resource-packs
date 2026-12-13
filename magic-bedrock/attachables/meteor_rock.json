@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "aaai:meteor_rock_bedrock",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/aaai_meteor_rock"
+      },
+      "geometry": {
+        "default": "geometry.aaai.meteor_rock"
+      },
+      "render_controllers": [
+        "controller.render.aaai_magic_circle"
+      ]
+    }
+  }
+}

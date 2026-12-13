@@ -1,0 +1,147 @@
+{
+  "resource_pack_name": "aaai_magic",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "aaai.tome_earth": {
+      "textures": "textures/items/tome_earth"
+    },
+    "aaai.tome_water": {
+      "textures": "textures/items/tome_water"
+    },
+    "aaai.tome_fire": {
+      "textures": "textures/items/tome_fire"
+    },
+    "aaai.tome_wind": {
+      "textures": "textures/items/tome_wind"
+    },
+    "aaai.tome_light": {
+      "textures": "textures/items/tome_light"
+    },
+    "aaai.tome_dark": {
+      "textures": "textures/items/tome_dark"
+    },
+    "aaai.tome_forbidden": {
+      "textures": "textures/items/tome_forbidden"
+    },
+    "aaai.spell_book_1": {
+      "textures": "textures/items/spell_book_1"
+    },
+    "aaai.spell_book_2": {
+      "textures": "textures/items/spell_book_2"
+    },
+    "aaai.spell_book_3": {
+      "textures": "textures/items/spell_book_3"
+    },
+    "aaai.spell_book_4": {
+      "textures": "textures/items/spell_book_4"
+    },
+    "aaai.spell_book_5": {
+      "textures": "textures/items/spell_book_5"
+    },
+    "aaai.spell_book_6": {
+      "textures": "textures/items/spell_book_6"
+    },
+    "aaai.spell_book_7": {
+      "textures": "textures/items/spell_book_7"
+    },
+    "aaai.spell_book_8": {
+      "textures": "textures/items/spell_book_8"
+    },
+    "aaai.spell_book_9": {
+      "textures": "textures/items/spell_book_9"
+    },
+    "aaai.casting_grimoire": {
+      "textures": "textures/items/casting_grimoire"
+    },
+    "aaai.magic_circle": {
+      "textures": "textures/items/magic_circle"
+    },
+    "aaai.forbidden_circle": {
+      "textures": "textures/items/forbidden_circle"
+    },
+    "aaai.verdant_mage_helmet": {
+      "textures": "textures/items/verdant_mage_helmet"
+    },
+    "aaai.verdant_mage_chestplate": {
+      "textures": "textures/items/verdant_mage_chestplate"
+    },
+    "aaai.verdant_mage_leggings": {
+      "textures": "textures/items/verdant_mage_leggings"
+    },
+    "aaai.verdant_mage_boots": {
+      "textures": "textures/items/verdant_mage_boots"
+    },
+    "aaai.azure_wizard_helmet": {
+      "textures": "textures/items/azure_wizard_helmet"
+    },
+    "aaai.azure_wizard_chestplate": {
+      "textures": "textures/items/azure_wizard_chestplate"
+    },
+    "aaai.azure_wizard_leggings": {
+      "textures": "textures/items/azure_wizard_leggings"
+    },
+    "aaai.azure_wizard_boots": {
+      "textures": "textures/items/azure_wizard_boots"
+    },
+    "aaai.crimson_wizard_helmet": {
+      "textures": "textures/items/crimson_wizard_helmet"
+    },
+    "aaai.crimson_wizard_chestplate": {
+      "textures": "textures/items/crimson_wizard_chestplate"
+    },
+    "aaai.crimson_wizard_leggings": {
+      "textures": "textures/items/crimson_wizard_leggings"
+    },
+    "aaai.crimson_wizard_boots": {
+      "textures": "textures/items/crimson_wizard_boots"
+    },
+    "aaai.azure_circle": {
+      "textures": "textures/items/azure_circle"
+    },
+    "aaai.orchid_circle": {
+      "textures": "textures/items/orchid_circle"
+    },
+    "aaai.magic_tome_bundle_earth": {
+      "textures": "textures/items/magic_tome_bundle_earth"
+    },
+    "aaai.magic_tome_bundle_light": {
+      "textures": "textures/items/magic_tome_bundle_light"
+    },
+    "aaai.magic_tome_bundle_water": {
+      "textures": "textures/items/magic_tome_bundle_water"
+    },
+    "aaai.magic_tome_bundle_fire": {
+      "textures": "textures/items/magic_tome_bundle_fire"
+    },
+    "aaai.magic_tome_bundle_wind": {
+      "textures": "textures/items/magic_tome_bundle_wind"
+    },
+    "aaai.magic_tome_bundle_dark": {
+      "textures": "textures/items/magic_tome_bundle_dark"
+    },
+    "aaai.magic_ring_earth": {
+      "textures": "textures/items/magic_ring_earth"
+    },
+    "aaai.magic_ring_water": {
+      "textures": "textures/items/magic_ring_water"
+    },
+    "aaai.magic_ring_fire": {
+      "textures": "textures/items/magic_ring_fire"
+    },
+    "aaai.magic_ring_wind": {
+      "textures": "textures/items/magic_ring_wind"
+    },
+    "aaai.magic_ring_light": {
+      "textures": "textures/items/magic_ring_light"
+    },
+    "aaai.magic_ring_dark": {
+      "textures": "textures/items/magic_ring_dark"
+    },
+    "aaai.magic_ring_test": {
+      "textures": "textures/items/magic_ring_test"
+    },
+    "aaai.magic_ring_forbidden": {
+      "textures": "textures/items/magic_ring_forbidden"
+    }
+  }
+}

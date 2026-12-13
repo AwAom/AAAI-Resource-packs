@@ -1,0 +1,204 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.aaai.dome_gyro",
+        "texture_width": 512,
+        "texture_height": 512,
+        "visible_bounds_width": 6,
+        "visible_bounds_height": 6,
+        "visible_bounds_offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "head",
+          "pivot": [
+            0,
+            24,
+            0
+          ]
+        },
+        {
+          "name": "ring0",
+          "parent": "head",
+          "pivot": [
+            0,
+            0.8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -32.768,
+                -31.968,
+                0
+              ],
+              "size": [
+                65.536,
+                65.536,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    512,
+                    512
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "ring1",
+          "parent": "ring0",
+          "pivot": [
+            0,
+            0.8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -32.768,
+                -31.968,
+                0
+              ],
+              "size": [
+                65.536,
+                65.536,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    512,
+                    512
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "ring2",
+          "parent": "ring1",
+          "pivot": [
+            0,
+            0.8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -32.768,
+                -31.968,
+                0
+              ],
+              "size": [
+                65.536,
+                65.536,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    512,
+                    512
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "ring3",
+          "parent": "ring2",
+          "pivot": [
+            0,
+            0.8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -32.768,
+                -31.968,
+                0
+              ],
+              "size": [
+                65.536,
+                65.536,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    512,
+                    512
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "ring4",
+          "parent": "ring3",
+          "pivot": [
+            0,
+            0.8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -32.768,
+                -31.968,
+                0
+              ],
+              "size": [
+                65.536,
+                65.536,
+                0
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    512,
+                    512
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

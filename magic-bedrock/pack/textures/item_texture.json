@@ -56,6 +56,9 @@
     "aaai.magic_circle": {
       "textures": "textures/items/magic_circle"
     },
+    "aaai.forbidden_circle": {
+      "textures": "textures/items/forbidden_circle"
+    },
     "aaai.verdant_mage_helmet": {
       "textures": "textures/items/verdant_mage_helmet"
     },
@@ -91,6 +94,30 @@
     },
     "aaai.crimson_wizard_boots": {
       "textures": "textures/items/crimson_wizard_boots"
+    },
+    "aaai.azure_circle": {
+      "textures": "textures/items/azure_circle"
+    },
+    "aaai.orchid_circle": {
+      "textures": "textures/items/orchid_circle"
+    },
+    "aaai.magic_tome_bundle_earth": {
+      "textures": "textures/items/magic_tome_bundle_earth"
+    },
+    "aaai.magic_tome_bundle_light": {
+      "textures": "textures/items/magic_tome_bundle_light"
+    },
+    "aaai.magic_tome_bundle_water": {
+      "textures": "textures/items/magic_tome_bundle_water"
+    },
+    "aaai.magic_tome_bundle_fire": {
+      "textures": "textures/items/magic_tome_bundle_fire"
+    },
+    "aaai.magic_tome_bundle_wind": {
+      "textures": "textures/items/magic_tome_bundle_wind"
+    },
+    "aaai.magic_tome_bundle_dark": {
+      "textures": "textures/items/magic_tome_bundle_dark"
     }
   }
 }

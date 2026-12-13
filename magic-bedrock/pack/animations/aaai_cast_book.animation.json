@@ -1,0 +1,58 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.aaai.cast_book.orbit": {
+      "loop": true,
+      "bones": {
+        "held": {
+          "scale": "1 - variable.aaai_cast_t"
+        },
+        "orbit1": {
+          "rotation": [
+            0,
+            "query.life_time*90",
+            0
+          ],
+          "scale": "!variable.is_first_person ? variable.aaai_cast_t : 0"
+        },
+        "orbit2": {
+          "rotation": [
+            0,
+            "query.life_time*90+120",
+            0
+          ],
+          "scale": "variable.aaai_books >= 3 ? (!variable.is_first_person ? variable.aaai_cast_t : 0) : 0"
+        },
+        "orbit3": {
+          "rotation": [
+            0,
+            "query.life_time*90+240",
+            0
+          ],
+          "scale": "variable.aaai_books >= 3 ? (!variable.is_first_person ? variable.aaai_cast_t : 0) : 0"
+        },
+        "bob1": {
+          "position": [
+            0,
+            "math.sin(query.life_time*120)*1.2",
+            0
+          ]
+        },
+        "bob2": {
+          "position": [
+            0,
+            "math.sin(query.life_time*120+120)*1.2",
+            0
+          ]
+        },
+        "bob3": {
+          "position": [
+            0,
+            "math.sin(query.life_time*120+240)*1.2",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

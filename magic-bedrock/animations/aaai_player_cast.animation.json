@@ -1,0 +1,24 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.aaai.player.cast": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "rotation": [
+            "math.lerp(this, -168 + math.sin(query.life_time*170)*7, variable.aaai_cast_t)",
+            "math.lerp(this, 0, variable.aaai_cast_t)",
+            "math.lerp(this, -1*(14 +math.sin(query.life_time*170+90)*6), variable.aaai_cast_t)"
+          ]
+        },
+        "leftarm": {
+          "rotation": [
+            "math.lerp(this, -168 + math.sin(query.life_time*170)*7, variable.aaai_cast_t)",
+            "math.lerp(this, 0, variable.aaai_cast_t)",
+            "math.lerp(this, 1*(14 + math.sin(query.life_time*170+90)*6), variable.aaai_cast_t)"
+          ]
+        }
+      }
+    }
+  }
+}
