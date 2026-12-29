@@ -1,0 +1,5 @@
+AAAI Backpack resource pack
+
+Backpack icon (tier 1): pixel art supplied by the server owner, converted to a 32x32 sprite
+(background removed, palette cleaned). Tier 1 art supplied by the server owner, who confirmed the right to use it; not covered by MIT.
+Tier 2-6 variants: recolours and tier markers of the same sprite made by AwAom / AAAI.

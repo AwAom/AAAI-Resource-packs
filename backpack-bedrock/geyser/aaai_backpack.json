@@ -1,0 +1,85 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:leather": [
+      {
+        "type": "definition",
+        "model": "aaai:backpack_t1",
+        "bedrock_identifier": "aaai:backpack_t1",
+        "display_name": "Backpack",
+        "bedrock_options": {
+          "icon": "aaai.backpack_t1",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:backpack_t2",
+        "bedrock_identifier": "aaai:backpack_t2",
+        "display_name": "Backpack",
+        "bedrock_options": {
+          "icon": "aaai.backpack_t2",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:backpack_t3",
+        "bedrock_identifier": "aaai:backpack_t3",
+        "display_name": "Backpack",
+        "bedrock_options": {
+          "icon": "aaai.backpack_t3",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:backpack_t4",
+        "bedrock_identifier": "aaai:backpack_t4",
+        "display_name": "Backpack",
+        "bedrock_options": {
+          "icon": "aaai.backpack_t4",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:backpack_t5",
+        "bedrock_identifier": "aaai:backpack_t5",
+        "display_name": "Backpack",
+        "bedrock_options": {
+          "icon": "aaai.backpack_t5",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aaai:backpack_t6",
+        "bedrock_identifier": "aaai:backpack_t6",
+        "display_name": "Backpack",
+        "bedrock_options": {
+          "icon": "aaai.backpack_t6",
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      }
+    ]
+  }
+}

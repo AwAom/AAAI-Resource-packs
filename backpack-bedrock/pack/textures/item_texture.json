@@ -1,0 +1,24 @@
+{
+  "resource_pack_name": "aaai",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "aaai.backpack_t1": {
+      "textures": "textures/items/backpack_t1"
+    },
+    "aaai.backpack_t2": {
+      "textures": "textures/items/backpack_t2"
+    },
+    "aaai.backpack_t3": {
+      "textures": "textures/items/backpack_t3"
+    },
+    "aaai.backpack_t4": {
+      "textures": "textures/items/backpack_t4"
+    },
+    "aaai.backpack_t5": {
+      "textures": "textures/items/backpack_t5"
+    },
+    "aaai.backpack_t6": {
+      "textures": "textures/items/backpack_t6"
+    }
+  }
+}

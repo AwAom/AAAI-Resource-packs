@@ -12,6 +12,7 @@ Optional resource packs for the **Island SMP** Minecraft server (Java Edition). 
 | Original Content | `content/` (Java), `content-bedrock/` (Bedrock) | Original 16x16/32x32 pixel-art item textures for the server's own items: Skill XP Bottles 1k-500k, Seeker Eye, Route Fragment, Heavy Core Fragment, Disarm Slime, Immortal Heart, Elytra Fragment, Salty Bedrock, Horcrux (MIT, made for this server). The glass-pane fix for Bedrock now lives in the Menu pack (`menu-bedrock/`); the Content Bedrock pack (`content-bedrock/`, 1.3.0; Java pack 1.3.1 fixes the plain bedrock texture) only carries the item textures |
 | Menu | `menu/` (Java), `menu-bedrock/` (Bedrock) | Flat 32x32 icons for the server's chest menus (travel, shop, bank, TPA, settings ...) via `custom_model_data: menu_*`, plus flat glass-pane fillers on Bedrock; all art is original (MIT). First public release 1.0.0 |
 | HUD | `hud/` (Java) | RPG-style health + armour bar drawn from a font, vanilla hearts/armour hidden; original art (MIT). First public release 1.0.0 (Bedrock bar tiles ship inside the Menu Bedrock pack) |
+| Backpack | `backpack/` (Java), `backpack-bedrock/` (Bedrock) | Icons for the 6 backpack tiers (`item_model aaai:backpack_t1..t6`); see `CREDITS.md` |
 | Advanced Netherite | `advanced-netherite/` | Textures/models for the AAAI-RM-AdvanceNetherite tiers (**GPL-3.0**, own licence file in the folder) |
 | Advanced Netherite (Bedrock) | `advanced-netherite-bedrock/` | Native Bedrock pack + Geyser mapping for those items (**GPL-3.0**) |
 

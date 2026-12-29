@@ -9,3 +9,4 @@ Everything else in this repository is MIT licensed (see `LICENSE`); the texture 
 - **reforge, reforge-bedrock** (1.6.x) - all stone, slot and ghost icons are original pixel art by AwAom / AAAI (no third-party material).
 - **magic, magic-bedrock** - released by the owner's decision (2026-11-30); per-image sources are in each folder's CREDITS.txt. The spell book icons are recoloured from the vanilla Minecraft book texture (c) Mojang/Microsoft and are not covered by this repository's MIT licence. Tome art is AI-assisted.
 - **content, content-bedrock** - original art by AwAom / AAAI (no third-party material).
+- **backpack, backpack-bedrock** (1.0.0) - Tier 1 art supplied by the server owner, who confirmed the right to use it; not covered by MIT. Tiers 2-6 are recolours of it by AwAom / AAAI.
