@@ -2,7 +2,546 @@
   "music.throne_boss": {
     "category": "music",
     "sounds": [
-      { "name": "aaai:throne_boss", "stream": true }
+      {
+        "name": "aaai:throne_boss",
+        "stream": true
+      }
+    ]
+  },
+  "tutorial.0.1-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.1-1"
+      }
+    ]
+  },
+  "tutorial.0.1-2.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.1-2"
+      }
+    ]
+  },
+  "tutorial.0.1-3.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.1-3"
+      }
+    ]
+  },
+  "tutorial.0.1-4.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.1-4"
+      }
+    ]
+  },
+  "tutorial.0.1-5.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.1-5"
+      }
+    ]
+  },
+  "tutorial.0.1-6.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.1-6"
+      }
+    ]
+  },
+  "tutorial.0.1-7.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.1-7"
+      }
+    ]
+  },
+  "tutorial.0.2-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.2-1"
+      }
+    ]
+  },
+  "tutorial.0.2-2.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.2-2"
+      }
+    ]
+  },
+  "tutorial.0.3-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.3-1"
+      }
+    ]
+  },
+  "tutorial.0.3-2.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.3-2"
+      }
+    ]
+  },
+  "tutorial.0.3-3.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.3-3"
+      }
+    ]
+  },
+  "tutorial.0.3-4.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/0.3-4"
+      }
+    ]
+  },
+  "tutorial.0.1-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.1-1"
+      }
+    ]
+  },
+  "tutorial.0.1-2.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.1-2"
+      }
+    ]
+  },
+  "tutorial.0.1-3.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.1-3"
+      }
+    ]
+  },
+  "tutorial.0.1-4.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.1-4"
+      }
+    ]
+  },
+  "tutorial.0.1-5.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.1-5"
+      }
+    ]
+  },
+  "tutorial.0.1-6.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.1-6"
+      }
+    ]
+  },
+  "tutorial.0.2-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.2-1"
+      }
+    ]
+  },
+  "tutorial.0.2-2.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.2-2"
+      }
+    ]
+  },
+  "tutorial.0.3-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.3-1"
+      }
+    ]
+  },
+  "tutorial.0.3-2.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.3-2"
+      }
+    ]
+  },
+  "tutorial.0.3-3.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.3-3"
+      }
+    ]
+  },
+  "tutorial.0.3-4.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/0.3-4"
+      }
+    ]
+  },
+  "tutorial.1.1-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.1-1"
+      }
+    ]
+  },
+  "tutorial.1.10-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.10-1"
+      }
+    ]
+  },
+  "tutorial.1.11-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.11-1"
+      }
+    ]
+  },
+  "tutorial.1.12-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.12-1"
+      }
+    ]
+  },
+  "tutorial.1.13-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.13-1"
+      }
+    ]
+  },
+  "tutorial.1.14-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.14-1"
+      }
+    ]
+  },
+  "tutorial.1.14-2.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.14-2"
+      }
+    ]
+  },
+  "tutorial.1.14-3.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.14-3"
+      }
+    ]
+  },
+  "tutorial.1.14-4.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.14-4"
+      }
+    ]
+  },
+  "tutorial.1.2-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.2-1"
+      }
+    ]
+  },
+  "tutorial.1.2-2.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.2-2"
+      }
+    ]
+  },
+  "tutorial.1.3-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.3-1"
+      }
+    ]
+  },
+  "tutorial.1.3-2.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.3-2"
+      }
+    ]
+  },
+  "tutorial.1.4-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.4-1"
+      }
+    ]
+  },
+  "tutorial.1.5-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.5-1"
+      }
+    ]
+  },
+  "tutorial.1.6-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.6-1"
+      }
+    ]
+  },
+  "tutorial.1.7-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.7-1"
+      }
+    ]
+  },
+  "tutorial.1.8-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.8-1"
+      }
+    ]
+  },
+  "tutorial.1.9-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/1.9-1"
+      }
+    ]
+  },
+  "tutorial.1.1-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.1-1"
+      }
+    ]
+  },
+  "tutorial.1.10-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.10-1"
+      }
+    ]
+  },
+  "tutorial.1.11-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.11-1"
+      }
+    ]
+  },
+  "tutorial.1.12-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.12-1"
+      }
+    ]
+  },
+  "tutorial.1.13-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.13-1"
+      }
+    ]
+  },
+  "tutorial.1.14-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.14-1"
+      }
+    ]
+  },
+  "tutorial.1.14-2.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.14-2"
+      }
+    ]
+  },
+  "tutorial.1.14-3.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.14-3"
+      }
+    ]
+  },
+  "tutorial.1.14-4.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.14-4"
+      }
+    ]
+  },
+  "tutorial.1.2-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.2-1"
+      }
+    ]
+  },
+  "tutorial.1.2-2.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.2-2"
+      }
+    ]
+  },
+  "tutorial.1.3-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.3-1"
+      }
+    ]
+  },
+  "tutorial.1.3-2.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.3-2"
+      }
+    ]
+  },
+  "tutorial.1.4-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.4-1"
+      }
+    ]
+  },
+  "tutorial.1.5-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.5-1"
+      }
+    ]
+  },
+  "tutorial.1.6-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.6-1"
+      }
+    ]
+  },
+  "tutorial.1.7-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.7-1"
+      }
+    ]
+  },
+  "tutorial.1.8-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.8-1"
+      }
+    ]
+  },
+  "tutorial.1.9-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/1.9-1"
+      }
+    ]
+  },
+  "tutorial.2.1-1.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/2.1-1"
+      }
+    ]
+  },
+  "tutorial.2.1-2.th": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/th/2.1-2"
+      }
+    ]
+  },
+  "tutorial.2.1-1.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/2.1-1"
+      }
+    ]
+  },
+  "tutorial.2.1-2.en": {
+    "category": "voice",
+    "sounds": [
+      {
+        "name": "aaai:tutorial/en/2.1-2"
+      }
     ]
   }
 }

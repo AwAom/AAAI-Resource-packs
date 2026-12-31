@@ -17,6 +17,20 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_grp_money"
         }
+      },
+      {
+        "when": "menu_buy",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_buy"
+        }
+      },
+      {
+        "when": "menu_offer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_offer"
+        }
       }
     ],
     "fallback": {

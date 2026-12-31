@@ -1,0 +1,118 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "menu_blue_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_0"
+        }
+      },
+      {
+        "when": "menu_blue_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_1"
+        }
+      },
+      {
+        "when": "menu_blue_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_2"
+        }
+      },
+      {
+        "when": "menu_blue_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_3"
+        }
+      },
+      {
+        "when": "menu_blue_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_4"
+        }
+      },
+      {
+        "when": "menu_blue_5",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_5"
+        }
+      },
+      {
+        "when": "menu_blue_6",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_6"
+        }
+      },
+      {
+        "when": "menu_blue_7",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_7"
+        }
+      },
+      {
+        "when": "menu_blue_8",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_8"
+        }
+      },
+      {
+        "when": "menu_blue_9",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_blue_9"
+        }
+      },
+      {
+        "when": "menu_rd_16",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_rd_16"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:special",
+      "base": "minecraft:item/template_banner",
+      "model": {
+        "type": "minecraft:banner",
+        "color": "blue"
+      },
+      "transformation": {
+        "left_rotation": [
+          0.0,
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "right_rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.6666667,
+          -0.6666667,
+          -0.6666667
+        ],
+        "translation": [
+          0.5,
+          0.0,
+          0.5
+        ]
+      }
+    }
+  }
+}

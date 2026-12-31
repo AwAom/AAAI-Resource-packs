@@ -331,6 +331,38 @@
           "icon": "aaai.menu_grp_money",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "emerald",
+        "bedrock_identifier": "aaai:menu_buy",
+        "display_name": "Menu Buy",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_buy"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_buy",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "emerald",
+        "bedrock_identifier": "aaai:menu_offer",
+        "display_name": "Menu Offer",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_offer"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_offer",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:wheat": [
@@ -1093,6 +1125,38 @@
           "icon": "aaai.menu_race_vampire",
           "creative_category": "none"
         }
+      },
+      {
+        "type": "definition",
+        "model": "redstone",
+        "bedrock_identifier": "aaai:menu_sell_red",
+        "display_name": "Menu Sell Red",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_sell_red"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_sell_red",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "redstone",
+        "bedrock_identifier": "aaai:menu_bid",
+        "display_name": "Menu Bid",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_bid"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_bid",
+          "creative_category": "none"
+        }
       }
     ],
     "minecraft:cod": [
@@ -1485,6 +1549,868 @@
         },
         "bedrock_options": {
           "icon": "aaai.menu_nm_other",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:black_banner": [
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_0",
+        "display_name": "Menu Black 0",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_0"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_0",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_1",
+        "display_name": "Menu Black 1",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_1"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_1",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_2",
+        "display_name": "Menu Black 2",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_2"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_2",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_3",
+        "display_name": "Menu Black 3",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_3"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_3",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_4",
+        "display_name": "Menu Black 4",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_4"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_4",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_5",
+        "display_name": "Menu Black 5",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_5"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_5",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_6",
+        "display_name": "Menu Black 6",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_6"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_6",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_7",
+        "display_name": "Menu Black 7",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_7"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_7",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_8",
+        "display_name": "Menu Black 8",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_8"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_8",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_9",
+        "display_name": "Menu Black 9",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_9"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_9",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_left",
+        "display_name": "Menu Black Left",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_left"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_left",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_right",
+        "display_name": "Menu Black Right",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_right"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_right",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_up",
+        "display_name": "Menu Black Up",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_up"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_up",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_black_down",
+        "display_name": "Menu Black Down",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_black_down"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_black_down",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_skip",
+        "display_name": "Menu Skip",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_skip"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_skip",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_skip_back",
+        "display_name": "Menu Skip Back",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_skip_back"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_skip_back",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_rd_20",
+        "display_name": "Menu Render Distance 20",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_rd_20"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_rd_20",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "black_banner",
+        "bedrock_identifier": "aaai:menu_enderupgrade",
+        "display_name": "Menu Ender Upgrade",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_enderupgrade"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_enderupgrade",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:blue_banner": [
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_0",
+        "display_name": "Menu Blue 0",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_0"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_0",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_1",
+        "display_name": "Menu Blue 1",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_1"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_1",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_2",
+        "display_name": "Menu Blue 2",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_2"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_2",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_3",
+        "display_name": "Menu Blue 3",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_3"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_3",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_4",
+        "display_name": "Menu Blue 4",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_4"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_4",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_5",
+        "display_name": "Menu Blue 5",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_5"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_5",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_6",
+        "display_name": "Menu Blue 6",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_6"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_6",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_7",
+        "display_name": "Menu Blue 7",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_7"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_7",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_8",
+        "display_name": "Menu Blue 8",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_8"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_8",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_blue_9",
+        "display_name": "Menu Blue 9",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_blue_9"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_blue_9",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "blue_banner",
+        "bedrock_identifier": "aaai:menu_rd_16",
+        "display_name": "Menu Render Distance 16",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_rd_16"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_rd_16",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:gray_banner": [
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_0",
+        "display_name": "Menu Fade 0",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_0"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_0",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_1",
+        "display_name": "Menu Fade 1",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_1"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_1",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_2",
+        "display_name": "Menu Fade 2",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_2"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_2",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_3",
+        "display_name": "Menu Fade 3",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_3"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_3",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_4",
+        "display_name": "Menu Fade 4",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_4"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_4",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_5",
+        "display_name": "Menu Fade 5",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_5"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_5",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_6",
+        "display_name": "Menu Fade 6",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_6"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_6",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_7",
+        "display_name": "Menu Fade 7",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_7"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_7",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_8",
+        "display_name": "Menu Fade 8",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_8"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_8",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_9",
+        "display_name": "Menu Fade 9",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_9"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_9",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_left",
+        "display_name": "Menu Fade Left",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_left"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_left",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_right",
+        "display_name": "Menu Fade Right",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_right"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_right",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_up",
+        "display_name": "Menu Fade Up",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_up"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_up",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "gray_banner",
+        "bedrock_identifier": "aaai:menu_fade_down",
+        "display_name": "Menu Fade Down",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_fade_down"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_fade_down",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:white_banner": [
+      {
+        "type": "definition",
+        "model": "white_banner",
+        "bedrock_identifier": "aaai:menu_left",
+        "display_name": "Menu Left",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_left"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_left",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "white_banner",
+        "bedrock_identifier": "aaai:menu_right",
+        "display_name": "Menu Right",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_right"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_right",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "white_banner",
+        "bedrock_identifier": "aaai:menu_up",
+        "display_name": "Menu Up",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_up"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_up",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "white_banner",
+        "bedrock_identifier": "aaai:menu_down",
+        "display_name": "Menu Down",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_down"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_down",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "white_banner",
+        "bedrock_identifier": "aaai:menu_rd_12",
+        "display_name": "Menu Render Distance 12",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_rd_12"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_rd_12",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "white_banner",
+        "bedrock_identifier": "aaai:menu_renderpass",
+        "display_name": "Menu Render Distance",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_renderpass"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_renderpass",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:yellow_banner": [
+      {
+        "type": "definition",
+        "model": "yellow_banner",
+        "bedrock_identifier": "aaai:menu_repeat",
+        "display_name": "Menu Repeat",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_repeat"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_repeat",
+          "creative_category": "none"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "yellow_banner",
+        "bedrock_identifier": "aaai:menu_rd_24",
+        "display_name": "Menu Render Distance 24",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_rd_24"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_rd_24",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:gold_ingot": [
+      {
+        "type": "definition",
+        "model": "gold_ingot",
+        "bedrock_identifier": "aaai:menu_balance_gold",
+        "display_name": "Menu Balance",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_balance"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_balance",
+          "creative_category": "none"
+        }
+      }
+    ],
+    "minecraft:writable_book": [
+      {
+        "type": "definition",
+        "model": "writable_book",
+        "bedrock_identifier": "aaai:menu_info_book",
+        "display_name": "Menu Info",
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "menu_info"
+        },
+        "bedrock_options": {
+          "icon": "aaai.menu_info",
           "creative_category": "none"
         }
       }

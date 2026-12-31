@@ -260,6 +260,171 @@
     "aaai.menu_nm_other": {
       "textures": "textures/items/menu_nm_other"
     },
+    "aaai.menu_buy": {
+      "textures": "textures/items/menu_buy"
+    },
+    "aaai.menu_sell_red": {
+      "textures": "textures/items/menu_sell_red"
+    },
+    "aaai.menu_bid": {
+      "textures": "textures/items/menu_bid"
+    },
+    "aaai.menu_offer": {
+      "textures": "textures/items/menu_offer"
+    },
+    "aaai.menu_black_0": {
+      "textures": "textures/items/menu_black_0"
+    },
+    "aaai.menu_black_1": {
+      "textures": "textures/items/menu_black_1"
+    },
+    "aaai.menu_black_2": {
+      "textures": "textures/items/menu_black_2"
+    },
+    "aaai.menu_black_3": {
+      "textures": "textures/items/menu_black_3"
+    },
+    "aaai.menu_black_4": {
+      "textures": "textures/items/menu_black_4"
+    },
+    "aaai.menu_black_5": {
+      "textures": "textures/items/menu_black_5"
+    },
+    "aaai.menu_black_6": {
+      "textures": "textures/items/menu_black_6"
+    },
+    "aaai.menu_black_7": {
+      "textures": "textures/items/menu_black_7"
+    },
+    "aaai.menu_black_8": {
+      "textures": "textures/items/menu_black_8"
+    },
+    "aaai.menu_black_9": {
+      "textures": "textures/items/menu_black_9"
+    },
+    "aaai.menu_blue_0": {
+      "textures": "textures/items/menu_blue_0"
+    },
+    "aaai.menu_blue_1": {
+      "textures": "textures/items/menu_blue_1"
+    },
+    "aaai.menu_blue_2": {
+      "textures": "textures/items/menu_blue_2"
+    },
+    "aaai.menu_blue_3": {
+      "textures": "textures/items/menu_blue_3"
+    },
+    "aaai.menu_blue_4": {
+      "textures": "textures/items/menu_blue_4"
+    },
+    "aaai.menu_blue_5": {
+      "textures": "textures/items/menu_blue_5"
+    },
+    "aaai.menu_blue_6": {
+      "textures": "textures/items/menu_blue_6"
+    },
+    "aaai.menu_blue_7": {
+      "textures": "textures/items/menu_blue_7"
+    },
+    "aaai.menu_blue_8": {
+      "textures": "textures/items/menu_blue_8"
+    },
+    "aaai.menu_blue_9": {
+      "textures": "textures/items/menu_blue_9"
+    },
+    "aaai.menu_fade_0": {
+      "textures": "textures/items/menu_fade_0"
+    },
+    "aaai.menu_fade_1": {
+      "textures": "textures/items/menu_fade_1"
+    },
+    "aaai.menu_fade_2": {
+      "textures": "textures/items/menu_fade_2"
+    },
+    "aaai.menu_fade_3": {
+      "textures": "textures/items/menu_fade_3"
+    },
+    "aaai.menu_fade_4": {
+      "textures": "textures/items/menu_fade_4"
+    },
+    "aaai.menu_fade_5": {
+      "textures": "textures/items/menu_fade_5"
+    },
+    "aaai.menu_fade_6": {
+      "textures": "textures/items/menu_fade_6"
+    },
+    "aaai.menu_fade_7": {
+      "textures": "textures/items/menu_fade_7"
+    },
+    "aaai.menu_fade_8": {
+      "textures": "textures/items/menu_fade_8"
+    },
+    "aaai.menu_fade_9": {
+      "textures": "textures/items/menu_fade_9"
+    },
+    "aaai.menu_left": {
+      "textures": "textures/items/menu_left"
+    },
+    "aaai.menu_right": {
+      "textures": "textures/items/menu_right"
+    },
+    "aaai.menu_up": {
+      "textures": "textures/items/menu_up"
+    },
+    "aaai.menu_down": {
+      "textures": "textures/items/menu_down"
+    },
+    "aaai.menu_black_left": {
+      "textures": "textures/items/menu_black_left"
+    },
+    "aaai.menu_black_right": {
+      "textures": "textures/items/menu_black_right"
+    },
+    "aaai.menu_black_up": {
+      "textures": "textures/items/menu_black_up"
+    },
+    "aaai.menu_black_down": {
+      "textures": "textures/items/menu_black_down"
+    },
+    "aaai.menu_fade_left": {
+      "textures": "textures/items/menu_fade_left"
+    },
+    "aaai.menu_fade_right": {
+      "textures": "textures/items/menu_fade_right"
+    },
+    "aaai.menu_fade_up": {
+      "textures": "textures/items/menu_fade_up"
+    },
+    "aaai.menu_fade_down": {
+      "textures": "textures/items/menu_fade_down"
+    },
+    "aaai.menu_repeat": {
+      "textures": "textures/items/menu_repeat"
+    },
+    "aaai.menu_skip": {
+      "textures": "textures/items/menu_skip"
+    },
+    "aaai.menu_skip_back": {
+      "textures": "textures/items/menu_skip_back"
+    },
+    "aaai.menu_rd_12": {
+      "textures": "textures/items/menu_rd_12"
+    },
+    "aaai.menu_rd_16": {
+      "textures": "textures/items/menu_rd_16"
+    },
+    "aaai.menu_rd_20": {
+      "textures": "textures/items/menu_rd_20"
+    },
+    "aaai.menu_rd_24": {
+      "textures": "textures/items/menu_rd_24"
+    },
+    "aaai.menu_renderpass": {
+      "textures": "textures/items/menu_renderpass"
+    },
+    "aaai.menu_enderupgrade": {
+      "textures": "textures/items/menu_enderupgrade"
+    },
     "aaai_glass_pane": {
       "textures": "textures/blocks/glass"
     },

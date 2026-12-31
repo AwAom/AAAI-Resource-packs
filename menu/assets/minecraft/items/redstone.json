@@ -10,6 +10,20 @@
           "type": "minecraft:model",
           "model": "aaai:item/menu_race_vampire"
         }
+      },
+      {
+        "when": "menu_sell_red",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_sell_red"
+        }
+      },
+      {
+        "when": "menu_bid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_bid"
+        }
       }
     ],
     "fallback": {

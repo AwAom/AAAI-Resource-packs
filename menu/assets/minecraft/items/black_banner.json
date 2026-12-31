@@ -1,0 +1,167 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "menu_black_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_0"
+        }
+      },
+      {
+        "when": "menu_black_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_1"
+        }
+      },
+      {
+        "when": "menu_black_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_2"
+        }
+      },
+      {
+        "when": "menu_black_3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_3"
+        }
+      },
+      {
+        "when": "menu_black_4",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_4"
+        }
+      },
+      {
+        "when": "menu_black_5",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_5"
+        }
+      },
+      {
+        "when": "menu_black_6",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_6"
+        }
+      },
+      {
+        "when": "menu_black_7",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_7"
+        }
+      },
+      {
+        "when": "menu_black_8",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_8"
+        }
+      },
+      {
+        "when": "menu_black_9",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_9"
+        }
+      },
+      {
+        "when": "menu_black_left",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_left"
+        }
+      },
+      {
+        "when": "menu_black_right",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_right"
+        }
+      },
+      {
+        "when": "menu_black_up",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_up"
+        }
+      },
+      {
+        "when": "menu_black_down",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_black_down"
+        }
+      },
+      {
+        "when": "menu_skip",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_skip"
+        }
+      },
+      {
+        "when": "menu_skip_back",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_skip_back"
+        }
+      },
+      {
+        "when": "menu_rd_20",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_rd_20"
+        }
+      },
+      {
+        "when": "menu_enderupgrade",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aaai:item/menu_enderupgrade"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:special",
+      "base": "minecraft:item/template_banner",
+      "model": {
+        "type": "minecraft:banner",
+        "color": "black"
+      },
+      "transformation": {
+        "left_rotation": [
+          0.0,
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "right_rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.6666667,
+          -0.6666667,
+          -0.6666667
+        ],
+        "translation": [
+          0.5,
+          0.0,
+          0.5
+        ]
+      }
+    }
+  }
+}

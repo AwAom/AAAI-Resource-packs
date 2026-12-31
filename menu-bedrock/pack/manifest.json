@@ -1,11 +1,11 @@
 {
   "format_version": 2,
   "header": {
-    "name": "AAAI-Menu (Bedrock) v27",
+    "name": "AAAI-Menu (Bedrock) v33",
     "description": "Menu icons and flat glass panes for AAAI chest menus",
     "uuid": "cad15830-2a93-4f7a-9cd0-b77286e67280",
     "version": [
-      27,
+      33,
       0,
       0
     ],
@@ -20,7 +20,7 @@
       "type": "resources",
       "uuid": "8b3ef8af-4361-4593-94af-80756a181b07",
       "version": [
-        18,
+        33,
         0,
         0
       ]
