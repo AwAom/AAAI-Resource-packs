@@ -2,72 +2,72 @@
  "providers": [
   {
    "type": "bitmap",
-   "file": "aaai:font/hud_armor_icon.png",
+   "file": "aaai:font/hud_armor_icon_pad.png",
    "ascent": 15,
-   "height": 9,
+   "height": 15,
    "chars": [
     "\ue0f2"
    ]
   },
   {
    "type": "bitmap",
-   "file": "aaai:font/hud_heart_gold.png",
+   "file": "aaai:font/hud_heart_gold_pad.png",
    "ascent": 15,
-   "height": 9,
+   "height": 15,
    "chars": [
     "\ue0f3"
    ]
   },
   {
    "type": "bitmap",
-   "file": "aaai:font/hud_air_icon.png",
+   "file": "aaai:font/hud_air_icon_pad.png",
    "ascent": 15,
-   "height": 9,
+   "height": 15,
    "chars": [
     "\ue0f5"
    ]
   },
   {
    "type": "bitmap",
-   "file": "aaai:font/hud_mana_icon.png",
+   "file": "aaai:font/hud_mana_icon_pad.png",
    "ascent": 15,
-   "height": 9,
+   "height": 15,
    "chars": [
     "\ue0f6"
    ]
   },
   {
    "type": "bitmap",
-   "file": "aaai:font/hud_shield_icon.png",
+   "file": "aaai:font/hud_shield_icon_pad.png",
    "ascent": 15,
-   "height": 9,
+   "height": 15,
    "chars": [
     "\ue0f7"
    ]
   },
   {
    "type": "bitmap",
-   "file": "aaai:font/hud_mana_tiles.png",
+   "file": "aaai:font/hud_mana_tiles_pad.png",
    "ascent": 15,
-   "height": 9,
+   "height": 15,
    "chars": [
     "\ue600\ue601\ue602\ue603\ue604\ue605\ue606\ue607\ue608"
    ]
   },
   {
    "type": "bitmap",
-   "file": "aaai:font/hud_mana_tiles9.png",
+   "file": "aaai:font/hud_mana_tiles9_pad.png",
    "ascent": 15,
-   "height": 9,
+   "height": 15,
    "chars": [
     "\ue610\ue611\ue612\ue613\ue614\ue615\ue616\ue617\ue618\ue619"
    ]
   },
   {
    "type": "bitmap",
-   "file": "aaai:font/hud_digits.png",
+   "file": "aaai:font/hud_digits_pad.png",
    "ascent": 14,
-   "height": 7,
+   "height": 14,
    "chars": [
     "\ue200\ue201\ue202\ue203\ue204\ue205\ue206\ue207\ue208\ue209\ue20a\ue20b\ue20c"
    ]

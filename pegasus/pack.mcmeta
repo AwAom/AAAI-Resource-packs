@@ -31,13 +31,7 @@
         "color": "#FF69B4"
       }
     ],
-    "min_format": [
-      88,
-      0
-    ],
-    "max_format": [
-      88,
-      0
-    ]
+    "min_format": [88, 0],
+    "max_format": [97, 1]
   }
 }

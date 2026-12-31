@@ -104,7 +104,7 @@
           "texture": "#2"
         }
       },
-      "shade": false
+      "shade": false, "shade_direction_override": "up"
     },
     {
       "from": [
@@ -137,7 +137,7 @@
           "texture": "#2"
         }
       },
-      "shade": false
+      "shade": false, "shade_direction_override": "up"
     }
   ],
   "display": {
